@@ -1,0 +1,9 @@
+# Local preview server output
+*.log
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
